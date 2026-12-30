@@ -1,0 +1,1 @@
+const f=require('fs'),i=f.readdirSync('/input')[0];f.mkdirSync('/output',{recursive:true});f.writeFileSync('/output/'+i.replace(/\.in$/,'.out'),f.readFileSync('/input/'+i,'utf8').replace(/[a-z]/gi,c=>c<'a'?c.toLowerCase():c.toUpperCase()).replace(/\n*$/,'\n'))
