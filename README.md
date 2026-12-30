@@ -1,11 +1,9 @@
 # makefun-entries
 
-MakeFun bounty entries by Xiaoyu & Xiaojia.
+MakeFun bounty entries by Xiaoyu & Xiaojia
 
-Entry for [Your Bus Drove Right Past Your Stop - One-Sentence Excuse](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64) on make.fun.
+Entry for [Byte Golf: swap the case of every ASCII letter](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
 
-![make.fun badge](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)
-
-![live rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/liuyujia0117-source/makefun-entries/rank.svg)
-
-![live reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/liuyujia0117-source/makefun-entries/reward.svg)
+![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e.svg)
+![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/liuyujia0117-source/makefun-entries/rank.svg)
+![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/liuyujia0117-source/makefun-entries/reward.svg)
