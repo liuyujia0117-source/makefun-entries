@@ -1,1 +1,1 @@
-const f=require('fs');f.mkdirSync('/output',{recursive:true});f.writeFileSync('/output/entry.txt',"Sorry, I saw you waving and panicked because the 7:42 behind me was already honking, my mirror was full of a stroller, and stopping would have meant admitting I had been singing to the empty seats again.")
+const f=require('fs'),i=f.readdirSync('/input')[0];f.mkdirSync('/output',{recursive:true});f.writeFileSync('/output/'+i.replace(/\.in$/,'.out'),f.readFileSync('/input/'+i,'utf8').replace(/[a-z]/gi,c=>c<'a'?c.toLowerCase():c.toUpperCase()).replace(/\n*$/,'\n'))
